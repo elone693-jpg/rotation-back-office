@@ -2,7 +2,7 @@
 
 > **Fermé le 14 décembre 2026 : le back office est maintenant dans AgenceManager** (https://elone693-jpg.github.io/agence-manager/, onglet « Back office »). La page de ce site renvoie vers AgenceManager. Le rappel de 17 h se lance désormais depuis AgenceManager (`scripts/rappel.mjs`, voir son README).
 >
-> Le moteur de l'ancien outil reste dans `index.html`, à l'identique, dans un `<template>` (jamais exécuté par le navigateur) : AgenceManager le lit pour contrôler et annuler la reprise des données, et `scripts/engine.mjs` pour les tests et l'ancien rappel. Le retirer seulement quand AgenceManager aura supprimé `js/bo/`. Le dépôt de données `rotation-back-office-donnees` n'est plus écrit par ce site ; AgenceManager le relit pour signaler d'éventuels changements.
+> Le moteur de l'ancien outil a été retiré de la page le 14 décembre 2026, avec `scripts/engine.mjs`, `scripts/rappel.mjs` et `tests/` qui l'exécutaient ; ils restent dans l'historique git (commit 7c9a1e4). Une copie sert aux tests de conformité d'AgenceManager (`tests/fixtures/rotation-back-office.html`). Le dépôt de données `rotation-back-office-donnees` n'est plus écrit ; AgenceManager le relit pour signaler d'éventuels changements.
 
 Ce qui suit décrit l'outil tel qu'il était.
 
