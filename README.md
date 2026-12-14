@@ -1,5 +1,11 @@
 # Rotation back office
 
+> **Fermé le 14 décembre 2026 : le back office est maintenant dans AgenceManager** (https://elone693-jpg.github.io/agence-manager/, onglet « Back office »). La page de ce site renvoie vers AgenceManager. Le rappel de 17 h se lance désormais depuis AgenceManager (`scripts/rappel.mjs`, voir son README).
+>
+> Le moteur de l'ancien outil reste dans `index.html`, à l'identique, dans un `<template>` (jamais exécuté par le navigateur) : AgenceManager le lit pour contrôler et annuler la reprise des données, et `scripts/engine.mjs` pour les tests et l'ancien rappel. Le retirer seulement quand AgenceManager aura supprimé `js/bo/`. Le dépôt de données `rotation-back-office-donnees` n'est plus écrit par ce site ; AgenceManager le relit pour signaler d'éventuels changements.
+
+Ce qui suit décrit l'outil tel qu'il était.
+
 Application autonome (PWA) de planification du back office de l'agence, pour iPhone et Mac. Chaque jour ouvré, une personne est « de back office » et assure tout le programme : mails de l'agence, alertes de départs et boîte mail du personnel le matin, émission d'appels l'après-midi.
 
 - **Adresse : https://elone693-jpg.github.io/rotation-back-office/**
