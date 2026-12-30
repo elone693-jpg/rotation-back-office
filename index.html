@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b4a5c">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://elone693-jpg.github.io/agence-manager/#/backoffice">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<noscript><meta http-equiv="refresh" content="0; url=https://elone693-jpg.github.io/agence-manager/#/backoffice"></noscript>
 <link rel="canonical" href="https://elone693-jpg.github.io/agence-manager/#/backoffice">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -22,6 +24,14 @@ a{color:#0b4a5c;font-weight:600}
 <p>La rotation, les absences, le programme du jour et l'activité se gèrent dans AgenceManager, onglet « Back office ». Cette page vous y emmène.</p>
 <p><a href="https://elone693-jpg.github.io/agence-manager/#/backoffice">Ouvrir AgenceManager</a></p>
 <p style="font-size:.85rem;opacity:.7">Si vous aviez installé cette page sur l'écran d'accueil, supprimez son icône et installez AgenceManager à la place.</p>
+<section id="reste" hidden>
+<h2 style="font-size:1.05rem">Des données sont restées sur cet appareil</h2>
+<p>L'ancien outil y garde des modifications qu'il n'a pas marquées comme envoyées. Si AgenceManager est à jour, vous pouvez les effacer. Sinon, téléchargez d'abord la copie : elle contient des noms et des absences, rangez-la dans un endroit privé.</p>
+<p><button type="button" id="telecharger">Télécharger la copie</button></p>
+<p><label><input type="checkbox" id="confirmer"> Je n'ai plus besoin de ces données</label></p>
+<p><button type="button" id="effacer">Effacer et ouvrir AgenceManager</button></p>
+</section>
 </main>
+<script src="nettoyage.js"></script>
 </body>
 </html>
