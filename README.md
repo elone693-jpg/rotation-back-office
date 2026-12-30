@@ -4,6 +4,8 @@
 >
 > Le moteur de l'ancien outil a été retiré de la page le 14 décembre 2026, avec `scripts/engine.mjs`, `scripts/rappel.mjs` et `tests/` qui l'exécutaient ; ils restent dans l'historique git (commit 7c9a1e4). Une copie sert aux tests de conformité d'AgenceManager (`tests/fixtures/rotation-back-office.html`). Le dépôt de données `rotation-back-office-donnees` n'est plus écrit ; AgenceManager le relit pour signaler d'éventuels changements.
 
+> En s'ouvrant, la page efface la clé d'accès GitHub laissée par l'ancien outil dans le navigateur, et sa copie des données si elle avait été envoyée (`nettoyage.js`). Sinon elle propose de la télécharger ou de l'effacer. `sw.js` supprime les caches de l'outil et se désinscrit. Tests : `node tests/nettoyage.test.cjs` (demande Playwright).
+
 Ce qui suit décrit l'outil tel qu'il était.
 
 Application autonome (PWA) de planification du back office de l'agence, pour iPhone et Mac. Chaque jour ouvré, une personne est « de back office » et assure tout le programme : mails de l'agence, alertes de départs et boîte mail du personnel le matin, émission d'appels l'après-midi.
